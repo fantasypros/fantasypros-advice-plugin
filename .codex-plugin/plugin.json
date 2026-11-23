@@ -1,6 +1,6 @@
 {
   "name": "fantasypros",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "FantasyPros fantasy football data and in-season workflows: start/sit, waivers, trades, player comparisons, and injury checks.",
   "author": {
     "name": "FantasyPros",
@@ -12,7 +12,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "FantasyPros",
+    "displayName": "FantasyPros: Fantasy Advice",
     "shortDescription": "Fantasy football advice from FantasyPros data",
     "longDescription": "Set your lineup, work the waiver wire, find fair trades, compare players, and check injuries using FantasyPros expert consensus rankings, projections, and your synced leagues. Answers are grounded in current FantasyPros data, with dated sources whenever outside news is needed.",
     "developerName": "FantasyPros",
