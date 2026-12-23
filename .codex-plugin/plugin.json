@@ -1,6 +1,6 @@
 {
   "name": "fantasypros",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "FantasyPros fantasy football data and in-season workflows: start/sit, waivers, trades, player comparisons, and injury checks.",
   "author": {
     "name": "FantasyPros",
@@ -10,7 +10,6 @@
   "repository": "https://github.com/fantasypros/fantasypros-advice-plugin",
   "keywords": ["fantasy football", "nfl", "start sit", "waivers", "trades", "rankings"],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "FantasyPros: Fantasy Advice",
     "shortDescription": "Fantasy football advice from FantasyPros data",

@@ -1,7 +1,7 @@
 {
   "name": "fantasypros",
   "displayName": "FantasyPros: Fantasy Advice",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "FantasyPros fantasy football data and in-season workflows: start/sit, waivers, trades, player comparisons, and injury checks.",
   "author": {
     "name": "FantasyPros",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://www.fantasypros.com/",
   "repository": "https://github.com/fantasypros/fantasypros-advice-plugin",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://support.fantasypros.com/hc/en-us/articles/55238312588571-What-tools-are-available-in-the-FantasyPros-MCP-Server",
   "supportUrl": "https://secure.fantasypros.com/support-request/",
   "privacyPolicyUrl": "https://www.fantasypros.com/about/privacy/",

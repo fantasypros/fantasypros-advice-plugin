@@ -19,41 +19,11 @@ directly.
 - To use premium advice tools, a FantasyPros premium subscription. See
   [What tools are available in the FantasyPros MCP Server](https://support.fantasypros.com/hc/en-us/articles/55238312588571-What-tools-are-available-in-the-FantasyPros-MCP-Server).
 
-## Install
+## Other MCP clients
 
-### Claude Code
-
-```
-/plugin marketplace add fantasypros/fantasypros-advice-plugin
-/plugin install fantasypros@fantasypros-advice-plugin
-```
-
-Run `/mcp`, choose **fantasypros**, and sign in with your FantasyPros account.
-
-### Claude apps and claude.ai
-
-Go to **Customize → Plugins**, add the marketplace
-`fantasypros/fantasypros-advice-plugin`, and install **FantasyPros**. Then open the
-plugin's **Connectors** tab and connect FantasyPros.
-
-### OpenAI Codex
-
-```
-codex plugin marketplace add fantasypros/fantasypros-advice-plugin
-```
-
-Run `/plugins`, install **FantasyPros**, and sign in when prompted.
-
-### ChatGPT and other MCP clients
-
-Add a remote MCP server with this URL:
-
-```
-https://api.fantasypros.com/mcp
-```
-
-The server uses OAuth, so your client prompts you to sign in with your
-FantasyPros account. This path gives you the tools but not the skills below.
+ChatGPT and other MCP clients can use the server on its own at
+https://api.fantasypros.com/mcp. You sign in with your FantasyPros account.
+This gives you the tools but not the skills below.
 
 ## Skills
 
